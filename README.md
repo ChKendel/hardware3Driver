@@ -10,12 +10,20 @@ optional solder-on step/direction header for two of the three motors (external
 closed-loop drivers such as MKS SERVO57), and a LIS2DH12 accelerometer on the
 board.
 
+![The board, still in the manufacturer's panel rails](doc/images/hardware3Driver_board.jpg)
+
+*The board as delivered by JLCPCB (order Y116), still in the panel rails: ESP32 module on the left, the three TMC2209 with the motor connectors on the right.*
+
 The same board is used in two devices:
 
 | Device | Boards | Axes |
 |---|---|---|
 | **MakerArm 7M**, a 7-axis robot arm | 3 per arm (`base`, `elbow`, `hand`) | 3 motors per board; on `base` two of them via step/dir to external drivers |
 | **Scara**, a small two-joint SCARA arm, <https://github.com/ChKendel/hardwareScara> | 1 in the base | X (upper arm) and Z (forearm); Y free |
+
+![Board with two stepper motors connected](doc/images/hardware3Driver_board_motors.jpg)
+
+*Two motors connected, as in the Scara: X and Z, the middle connector Y free.*
 
 The board is an independent open-hardware project of its own: own design,
 own releases, licensed under CERN-OHL-W-2.0. Hardware status 2026-12-01:

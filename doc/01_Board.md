@@ -23,6 +23,10 @@ things a standard board usually lacks:
 No USB connector: the board is flashed through six pads on the back with a
 pogo-pin clip (`03_Flashing.md`).
 
+![The board, still in the manufacturer's panel rails](images/hardware3Driver_board.jpg)
+
+*The board as delivered by JLCPCB (order Y116), still in the panel rails: ESP32 module on the left, the three TMC2209 with the motor connectors on the right.*
+
 The board is used in two devices:
 
 | Device | Boards | Use |

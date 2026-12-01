@@ -10,12 +10,20 @@ I2C-Schnittstelle nach aussen, ein optional auflötbarer Step/Dir-Anschluss für
 zwei der drei Motoren (externe Closed-Loop-Treiber wie MKS SERVO57) und ein
 Lagesensor LIS2DH12 auf der Platine.
 
+![Das Board, noch in den Nutzenrändern des Herstellers](doc/images/hardware3Driver_board.jpg)
+
+*Das Board wie von JLCPCB geliefert (Bestellung Y116), noch in den Nutzenrändern: links das ESP32-Modul, rechts die drei TMC2209 mit den Motorsteckern.*
+
 Dasselbe Board steckt in zwei Geräten:
 
 | Gerät | Boards | Achsen |
 |---|---|---|
 | **MakerArm 7M**, ein 7-achsiger Roboterarm | 3 je Arm (`base`, `elbow`, `hand`) | 3 Motoren je Board; auf `base` zwei davon per Step/Dir an externe Treiber |
 | **Scara**, ein kleiner SCARA-Arm mit zwei Gelenken, <https://github.com/ChKendel/hardwareScara> | 1 im Sockel | X (Oberarm) und Z (Unterarm); Y frei |
+
+![Board mit zwei angeschlossenen Schrittmotoren](doc/images/hardware3Driver_board_motors.jpg)
+
+*Zwei Motoren angeschlossen, wie im Scara: X und Z, der mittlere Stecker Y frei.*
 
 Das Board ist ein eigenständiges Open-Hardware-Projekt: eigener Entwurf,
 eigene Releases, Lizenz CERN-OHL-W-2.0. Stand 2026-12-01: Boards bei JLCPCB

@@ -24,6 +24,10 @@ Dinge, die ein Standard-Board meist nicht hat:
 Kein USB-Anschluss: geflasht wird über sechs Kontakte auf der Rückseite mit
 einer Pogo-Pin-Klammer (`03_Flashing.de.md`).
 
+![Das Board, noch in den Nutzenrändern des Herstellers](images/hardware3Driver_board.jpg)
+
+*Das Board wie von JLCPCB geliefert (Bestellung Y116), noch in den Nutzenrändern: links das ESP32-Modul, rechts die drei TMC2209 mit den Motorsteckern.*
+
 Das Board steckt in zwei Geräten:
 
 | Gerät | Boards | Einsatz |
