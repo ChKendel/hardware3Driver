@@ -1,0 +1,28 @@
+# Geladene FluidNC-Dateien (download_fluidnc.sh), kommen aus dem Release
+firmware/flash/*.bin
+firmware/flash/index.html.gz
+firmware/flash/*.elf
+
+# LaTeX-Bauartefakte der Anleitung (doc/README.de.tex), nur die PDF einchecken
+doc/*.aux
+doc/*.log
+doc/*.toc
+doc/*.lof
+doc/*.out
+doc/*.idx
+doc/*.ilg
+doc/*.ind
+doc/*.fls
+doc/*.fdb_latexmk
+doc/*.synctex.gz
+
+# Python
+__pycache__/
+*.pyc
+
+# KiCad: Sicherungen und Autosave, nicht die Projektdateien
+hardware/kicad/**/*-backups/
+hardware/kicad/**/_autosave-*
+hardware/kicad/**/*.kicad_prl
+hardware/kicad/**/fp-info-cache
+hardware/kicad/**/*.lck

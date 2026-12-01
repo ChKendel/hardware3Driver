@@ -1,0 +1,1 @@
+esptool.py --chip esp32 elf2image -o firmware.bin firmware.elf
