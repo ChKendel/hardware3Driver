@@ -11,6 +11,14 @@ version: 1.0.0
 date-released: 2026-12-02
 license: CERN-OHL-W-2.0
 repository-code: "https://github.com/ChKendel/hardware3Driver"
+doi: 10.5281/zenodo.24739404
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24739404
+    description: "Concept DOI, all versions"
+  - type: doi
+    value: 10.5281/zenodo.24739405
+    description: "Version 1.0.0"
 abstract: >-
   Open-hardware ESP32 board (59 x 29 mm, 4 layers) with three TMC2209
   stepper drivers in UART mode for FluidNC v4.0.0; 12 to 24 V supply, I2C

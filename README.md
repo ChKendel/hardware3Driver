@@ -2,6 +2,8 @@
 
 *Deutsche Fassung: [README.de.md](README.de.md)*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739404.svg)](https://doi.org/10.5281/zenodo.24739404)
+
 **ESP32 board with three TMC2209 stepper drivers for FluidNC**, 59 × 29 mm,
 small enough to fit inside the joints of a robot arm. It runs the unmodified
 official [FluidNC](https://github.com/bdring/FluidNC) v4.0.0 and differs from
@@ -26,9 +28,11 @@ The same board is used in two devices:
 *Two motors connected, as in the Scara: X and Z, the middle connector Y free.*
 
 The board is an independent open-hardware project of its own: own design,
-own releases, licensed under CERN-OHL-W-2.0. Hardware status 2026-12-01:
+own releases, licensed under CERN-OHL-W-2.0. Hardware status 2026-12-02:
 boards manufactured and assembled at JLCPCB (order Y116), in use in both
-devices. Open: first release and DOI.
+devices; release v1.0.0 archived on Zenodo, DOI
+[10.5281/zenodo.24739405](https://doi.org/10.5281/zenodo.24739405) (this version),
+[10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404) (all versions).
 
 ## The board
 
@@ -110,8 +114,10 @@ rules that apply to them. The licences exclude any warranty (`LICENSE.md`).
 
 ## Citing
 
-Until a DOI is assigned: "Kendel, C. (2026). hardware3Driver: ESP32 board
-with three TMC2209 drivers for FluidNC. Version 1.0.0.
-https://github.com/ChKendel/hardware3Driver" (machine-readable:
-[`CITATION.cff`](CITATION.cff)). A Zenodo DOI will follow with the first
-release.
+Kendel, C. (2026). *hardware3Driver: ESP32 board with three TMC2209 stepper
+drivers for FluidNC* (v1.0.0) [Physical object]. Zenodo.
+<https://doi.org/10.5281/zenodo.24739405>
+
+The DOI <https://doi.org/10.5281/zenodo.24739404> always resolves to the latest
+version. Machine-readable: [`CITATION.cff`](CITATION.cff) (GitHub "Cite this
+repository").

@@ -2,6 +2,8 @@
 
 *English version: [README.md](README.md)*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739404.svg)](https://doi.org/10.5281/zenodo.24739404)
+
 **ESP32-Board mit drei TMC2209-Schrittmotortreibern für FluidNC**, 59 × 29 mm,
 klein genug für die Gelenke eines Roboterarms. Es läuft mit dem unveränderten
 offiziellen [FluidNC](https://github.com/bdring/FluidNC) v4.0.0 und
@@ -26,9 +28,11 @@ Dasselbe Board steckt in zwei Geräten:
 *Zwei Motoren angeschlossen, wie im Scara: X und Z, der mittlere Stecker Y frei.*
 
 Das Board ist ein eigenständiges Open-Hardware-Projekt: eigener Entwurf,
-eigene Releases, Lizenz CERN-OHL-W-2.0. Stand 2026-12-01: Boards bei JLCPCB
-gefertigt und bestückt (Bestellung Y116), in beiden Geräten im Einsatz.
-Offen: erstes Release und DOI.
+eigene Releases, Lizenz CERN-OHL-W-2.0. Stand 2026-12-02: Boards bei JLCPCB
+gefertigt und bestückt (Bestellung Y116), in beiden Geräten im Einsatz;
+Release v1.0.0 auf Zenodo archiviert, DOI
+[10.5281/zenodo.24739405](https://doi.org/10.5281/zenodo.24739405) (diese Version),
+[10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404) (alle Versionen).
 
 ## Was das Board ist
 
@@ -111,8 +115,10 @@ Lizenzen schliessen jede Gewährleistung aus (`LICENSE.md`).
 
 ## Zitieren
 
-Bis eine DOI vergeben ist: «Kendel, C. (2026). hardware3Driver: ESP32 board
-with three TMC2209 drivers for FluidNC. Version 1.0.0.
-https://github.com/ChKendel/hardware3Driver» (maschinenlesbar:
-[`CITATION.cff`](CITATION.cff)). Die Zenodo-DOI folgt mit dem ersten
-Release.
+Kendel, C. (2026). *hardware3Driver: ESP32 board with three TMC2209 stepper
+drivers for FluidNC* (v1.0.0) [Physical object]. Zenodo.
+<https://doi.org/10.5281/zenodo.24739405>
+
+Die DOI <https://doi.org/10.5281/zenodo.24739404> zeigt immer auf die neuste
+Version. Maschinenlesbar: [`CITATION.cff`](CITATION.cff) (GitHub «Cite this
+repository»).

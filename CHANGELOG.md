@@ -6,7 +6,9 @@ and documentation share one version number; the Git tag of a version is
 
 ## v1.0.0 – 2026-12-02
 
-First release. Board as manufactured and assembled at JLCPCB on 2025-12-17
+First release, archived on Zenodo: DOI [10.5281/zenodo.24739405](https://doi.org/10.5281/zenodo.24739405)
+(all versions: [10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404)).
+Board as manufactured and assembled at JLCPCB on 2025-12-17
 (order Y116, 10 pieces), in use since then in the MakerArm 7M (three boards)
 and in the Scara (one board).
 
