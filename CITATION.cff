@@ -1,0 +1,31 @@
+# Citation metadata (Citation File Format 1.2.0). GitHub shows it under
+# "Cite this repository"; Zenodo reads it when a release is archived.
+cff-version: 1.2.0
+message: "If you use this board or its design files, please cite it as below."
+type: dataset
+title: "hardware3Driver: ESP32 board with three TMC2209 stepper drivers for FluidNC"
+authors:
+  - family-names: Kendel
+    given-names: Christoph
+version: 1.0.0
+date-released: 2026-12-02
+license: CERN-OHL-W-2.0
+repository-code: "https://github.com/ChKendel/hardware3Driver"
+abstract: >-
+  Open-hardware ESP32 board (59 x 29 mm, 4 layers) with three TMC2209
+  stepper drivers in UART mode for FluidNC v4.0.0; 12 to 24 V supply, I2C
+  to the outside, optional step/direction header for two axes, LIS2DH12
+  accelerometer, programming through six pogo-pin pads. KiCad 9 sources,
+  fabrication data as manufactured (JLCPCB order Y116), flashing scripts,
+  FluidNC configurations and documentation in English and German.
+keywords:
+  - ESP32
+  - TMC2209
+  - FluidNC
+  - stepper driver
+  - CNC controller
+  - robot arm
+  - SCARA
+  - KiCad
+  - open hardware
+  - CERN-OHL-W

@@ -68,6 +68,7 @@ ist nicht Teil dieses Projekts; das Board funktioniert ohne ihn.
 | [`firmware/tools/`](firmware/tools/) | Hilfsskripte serielle Schnittstelle |
 | [`doc/`](doc/) | Anleitungen, siehe unten |
 | [`LICENSES/`](LICENSES/) | Lizenztexte |
+| [`CHANGELOG.md`](CHANGELOG.md), [`CITATION.cff`](CITATION.cff) | Versionen; Zitierdaten (GitHub «Cite this repository», Zenodo) |
 
 ## Dokumentation (`doc/`)
 
@@ -111,5 +112,7 @@ Lizenzen schliessen jede Gewährleistung aus (`LICENSE.md`).
 ## Zitieren
 
 Bis eine DOI vergeben ist: «Kendel, C. (2026). hardware3Driver: ESP32 board
-with three TMC2209 drivers for FluidNC. Repository, Version <Tag>.» Die
-Zenodo-DOI folgt mit dem ersten Release.
+with three TMC2209 drivers for FluidNC. Version 1.0.0.
+https://github.com/ChKendel/hardware3Driver» (maschinenlesbar:
+[`CITATION.cff`](CITATION.cff)). Die Zenodo-DOI folgt mit dem ersten
+Release.

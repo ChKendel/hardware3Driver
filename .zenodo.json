@@ -1,0 +1,27 @@
+{
+  "upload_type": "physicalobject",
+  "title": "hardware3Driver: ESP32 board with three TMC2209 stepper drivers for FluidNC",
+  "description": "<p>Open-hardware ESP32 board (59 &times; 29 mm, 4 layers) with three TMC2209 stepper drivers in UART mode for FluidNC v4.0.0: 12 to 24 V supply, I2C to the outside, optional step/direction header for two of the three axes, LIS2DH12 accelerometer on board, programming through six pogo-pin pads from a Raspberry Pi. The archive contains the KiCad 9 sources, the fabrication data as manufactured (Gerber, BOM, CPL, schematic PDF; JLCPCB order Y116), the flashing scripts, the FluidNC configurations of the MakerArm 7M boards and the documentation in English and German.</p><p>The board is used in the MakerArm 7M robot arm (three boards) and in the Scara arm (one board, <a href=\"https://github.com/ChKendel/hardwareScara\">hardwareScara</a>). Hardware CERN-OHL-W-2.0, documentation CC BY 4.0, scripts and configurations GPL-3.0-or-later. Source repository: <a href=\"https://github.com/ChKendel/hardware3Driver\">github.com/ChKendel/hardware3Driver</a>.</p>",
+  "creators": [
+    { "name": "Kendel, Christoph" }
+  ],
+  "license": "cern-ohl-w-2.0",
+  "keywords": [
+    "ESP32", "TMC2209", "FluidNC", "stepper driver", "CNC controller",
+    "robot arm", "SCARA", "KiCad", "open hardware", "CERN-OHL-W"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ChKendel/hardware3Driver",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/bdring/FluidNC/releases/tag/v4.0.0",
+      "relation": "requires",
+      "resource_type": "software"
+    }
+  ],
+  "language": "eng",
+  "access_right": "open"
+}

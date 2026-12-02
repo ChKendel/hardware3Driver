@@ -69,6 +69,7 @@ it.
 | [`firmware/tools/`](firmware/tools/) | serial helper scripts |
 | [`doc/`](doc/) | guides, see below |
 | [`LICENSES/`](LICENSES/) | licence texts |
+| [`CHANGELOG.md`](CHANGELOG.md), [`CITATION.cff`](CITATION.cff) | versions; citation metadata (GitHub "Cite this repository", Zenodo) |
 
 ## Documentation (`doc/`)
 
@@ -110,5 +111,7 @@ rules that apply to them. The licences exclude any warranty (`LICENSE.md`).
 ## Citing
 
 Until a DOI is assigned: "Kendel, C. (2026). hardware3Driver: ESP32 board
-with three TMC2209 drivers for FluidNC. Repository, version <tag>." A Zenodo
-DOI will follow with the first release.
+with three TMC2209 drivers for FluidNC. Version 1.0.0.
+https://github.com/ChKendel/hardware3Driver" (machine-readable:
+[`CITATION.cff`](CITATION.cff)). A Zenodo DOI will follow with the first
+release.

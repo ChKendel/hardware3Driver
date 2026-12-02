@@ -94,14 +94,10 @@ cable crossed (swap 2 and 3) from the cable maker. Reversed polarity within
 one coil is harmless, it only reverses the direction (invertible in the
 configuration).
 
-![Sample of the motor cable on a ruler, for approval by the manufacturer](images/hardware3Driver_motorkabel_muster_1.jpg)
-
-*Approval photo from the manufacturer: motor cable, 12 cm, board connector
-on the left.*
-
-![Sample of the motor cable from above](images/hardware3Driver_motorkabel_muster_2.jpg)
-
-*Second approval photo.*
+The manufacturer's approval photos (cable on a ruler, 12 cm, board connector
+on the left) are not reproduced here; they are the manufacturer's pictures.
+A cable in use is visible in the photo of the board with two motors in
+`01_Board.md`.
 
 Flashing: JLCPCB flashes only within the normal assembly order, for a fee,
 through an interface on the board; for this board without USB it is not

@@ -96,13 +96,10 @@ Pin 2–4 zeigen je einige Ohm (Spule), Pin 1–2 offen. Liegt eine Spule auf
 vertauschte Polung innerhalb einer Spule ist harmlos, sie dreht nur die
 Richtung um (in der Konfiguration umkehrbar).
 
-![Muster des Motorkabels auf dem Massstab, zur Freigabe vom Hersteller](images/hardware3Driver_motorkabel_muster_1.jpg)
-
-*Freigabefoto des Herstellers: Motorkabel, 12 cm, Board-Stecker links.*
-
-![Muster des Motorkabels von oben](images/hardware3Driver_motorkabel_muster_2.jpg)
-
-*Zweites Freigabefoto.*
+Die Freigabefotos des Herstellers (Kabel auf dem Massstab, 12 cm,
+Board-Stecker links) sind hier nicht abgedruckt; es sind Bilder des
+Herstellers. Ein Kabel im Einsatz zeigt das Foto des Boards mit zwei Motoren
+in `01_Board.de.md`.
 
 Flashen: JLCPCB flasht nur im normalen Bestückungsauftrag gegen Gebühr über
 eine Schnittstelle am Board; für dieses Board ohne USB lohnt es sich nicht.

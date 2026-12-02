@@ -17,8 +17,6 @@ Images that are not the author's work and therefore **not** under CC BY 4.0
 
 - `doc/images/hardware3Driver_jlcpcb_oben.png`, `..._unten.png`: views of
   the production data rendered by JLCPCB during order checking.
-- `doc/images/hardware3Driver_motorkabel_muster_1.jpg`, `..._2.jpg`:
-  approval photos of the motor cable sample taken by the cable manufacturer.
 
 Notes:
 
