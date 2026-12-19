@@ -24,7 +24,7 @@ Eintrag `Config/Filename` sagt dem Board, welche gilt.
 
 ℹ️ **Lagesensor:** `3axis_hand_v8.yaml` ist `3axis_hand_v7.yaml` plus den
 Abschnitt `i2c0:` (vor `start:`, ohne Einrückung). Nur mit der
-Fork-Firmware `v4.0.0-i2c` nutzbar (M260/M261, `01_Board.de.md` §1.6); mit
+Fork-Firmware `v4.0.0-i2c-1` oder neuer nutzbar (M260/M261, `01_Board.de.md` §1.6); mit
 unverändertem FluidNC ist der Abschnitt harmlos, aber ungenutzt.
 ```yaml
 i2c0:

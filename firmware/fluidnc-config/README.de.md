@@ -13,7 +13,7 @@ in <https://github.com/ChKendel/hardwareScara>.
 | `3axis_base_v5.yaml` | Arm, Board `base` auf dem Schlitten | x Nema17 (Schlitten), y Nema23 Schulter, z Nema23 Ellbogen | y und z gehen als Step/Dir an externe Treiber MKS SERVO57; `shared_stepper_disable_pin` gpio.13; `probe` und `PWM` noch aus dem FluidNC-Beispiel |
 | `3axis_ellbow_v5.yaml` | Arm, Board `elbow` im Ellbogen | x Nema14 (Unterarm-Dreher a); y, z unbenutzt | je Motor eigener `disable_pin` |
 | `3axis_hand_v7.yaml` | Arm, Board `hand` im Unterarm | x Knick b, y Hand-Drehung c, z Greifer e (Nema14) | wie elbow, andere Schrittzahlen und Ströme |
-| `3axis_hand_v8.yaml` | wie v7, seit 2026-11-27 auf dem Board `hand` | wie v7 | v7 + Abschnitt `i2c0:` (gpio.21/22, 100 kHz) für den Lagesensor; nur mit der Fork-Firmware `v4.0.0-i2c` (M260/M261) von Nutzen, sonst harmlos |
+| `3axis_hand_v8.yaml` | wie v7, seit 2026-11-27 auf dem Board `hand` | wie v7 | v7 + Abschnitt `i2c0:` (gpio.21/22, 100 kHz) für den Lagesensor; nur mit der Fork-Firmware `v4.0.0-i2c-1` oder neuer (M260/M261) von Nutzen, sonst harmlos |
 
 ## Was alle drei gemeinsam haben (Belegung des Boards)
 

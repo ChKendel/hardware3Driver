@@ -13,7 +13,7 @@ repository: `firmware/scara_xz.yaml` in
 | `3axis_base_v5.yaml` | arm, board `base` on the carriage | x NEMA 17 (carriage), y NEMA 23 shoulder, z NEMA 23 elbow | y and z go as step/dir to external MKS SERVO57 drivers; `shared_stepper_disable_pin` gpio.13; `probe` and `PWM` left over from the FluidNC example |
 | `3axis_ellbow_v5.yaml` | arm, board `elbow` in the elbow | x NEMA 14 (forearm rotation a); y, z unused | separate `disable_pin` per motor |
 | `3axis_hand_v7.yaml` | arm, board `hand` in the forearm | x bend b, y hand rotation c, z gripper e (NEMA 14) | like elbow, other step counts and currents |
-| `3axis_hand_v8.yaml` | like v7, on the board `hand` since 2026-11-27 | like v7 | v7 + section `i2c0:` (gpio.21/22, 100 kHz) for the accelerometer; useful only with the fork firmware `v4.0.0-i2c` (M260/M261), harmless otherwise |
+| `3axis_hand_v8.yaml` | like v7, on the board `hand` since 2026-11-27 | like v7 | v7 + section `i2c0:` (gpio.21/22, 100 kHz) for the accelerometer; useful only with the fork firmware `v4.0.0-i2c-1` or later (M260/M261), harmless otherwise |
 
 ## What all three have in common (pin assignment of the board)
 

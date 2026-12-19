@@ -3,6 +3,7 @@
 *Deutsche Fassung: [README.de.md](README.de.md)*
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739404.svg)](https://doi.org/10.5281/zenodo.24739404)
+[![OSHWA CH000033](https://img.shields.io/badge/OSHWA-CH000033-5b9bd5)](https://certification.oshwa.org/ch000033.html)
 
 **ESP32 board with three TMC2209 stepper drivers for FluidNC**, 59 × 29 mm,
 small enough to fit inside the joints of a robot arm. It runs the unmodified
@@ -32,7 +33,9 @@ own releases, licensed under CERN-OHL-W-2.0. Hardware status 2026-12-02:
 boards manufactured and assembled at JLCPCB (order Y116), in use in both
 devices; release v1.0.0 archived on Zenodo, DOI
 [10.5281/zenodo.24739405](https://doi.org/10.5281/zenodo.24739405) (this version),
-[10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404) (all versions).
+[10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404) (all versions);
+certified open source hardware by OSHWA since 2026-12-04, UID
+[CH000033](https://certification.oshwa.org/ch000033.html).
 
 ## The board
 
@@ -46,7 +49,7 @@ devices; release v1.0.0 archived on Zenodo, DOI
 | Sensor | LIS2DH12 3-axis accelerometer (I2C address 0x18); not read by FluidNC v4.0.0, see below |
 | Programming | no USB; six pads on the back (IO0, EN, TX, RX, GND, 3.3 V) for a pogo-pin clip, flashed from a Raspberry Pi |
 | Design | KiCad 9; manufactured and assembled at JLCPCB (PCBWay or Aisler work as well) |
-| Licence | hardware CERN-OHL-W-2.0 · documentation CC BY 4.0 · scripts and configurations GPL-3.0-or-later ([LICENSE.md](LICENSE.md)) |
+| Licence | hardware CERN-OHL-W-2.0 · documentation CC BY 4.0 · scripts and configurations GPL-3.0-or-later ([LICENSE.md](LICENSE.md)) · OSHWA certification [CH000033](https://certification.oshwa.org/ch000033.html) |
 
 Specifications, pin assignment, connectors and assembly variants:
 [doc/01_Board.md](doc/01_Board.md).
@@ -56,7 +59,7 @@ Specifications, pin assignment, connectors and assembly variants:
 The LIS2DH12 is always fitted (the symbol value in the KiCad schematic reads
 "LIS2HH12" by mistake; the BOM with LCSC C110926 = LIS2DH12TR is
 authoritative). Unmodified FluidNC does not read it. A separate fork,
-<https://github.com/ChKendel/FluidNC>, branch `v4.0.0-i2c`, release `v4.0.0-i2c-1` (FluidNC v4.0.0
+<https://github.com/ChKendel/FluidNC>, branch `main`, release `v4.0.0-i2c-1` (FluidNC v4.0.0
 plus the G-code commands M260/M261 for I2C), reads the sensor through the
 FluidNC console; this has been verified on two boards (2026-11-24 and
 2026-11-27). The fork is not part of this project; the board works without

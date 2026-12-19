@@ -110,7 +110,7 @@ Was die Dateien über die Belegung des Boards verraten, steht in
 ## Firmware für den Lagesensor (Option)
 
 Den LIS2DH12 auf dem Board liest unverändertes FluidNC nicht. Der separate
-Fork <https://github.com/ChKendel/FluidNC>, Zweig `v4.0.0-i2c`, Release `v4.0.0-i2c-1`, ergänzt die
+Fork <https://github.com/ChKendel/FluidNC>, Zweig `main`, Release `v4.0.0-i2c-1`, ergänzt die
 G-Code-Befehle M260/M261 für I2C; dort gebaut, wird seine `firmware.bin` mit
 denselben Skripten anstelle von `firmware400.bin` geflasht. Er ist nicht Teil
 dieses Projekts (`../doc/01_Board.de.md` §1.6).

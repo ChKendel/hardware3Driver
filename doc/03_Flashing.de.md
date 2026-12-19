@@ -6,7 +6,7 @@ Am Ende läuft FluidNC v4.0.0 auf dem Board, und `$I` meldet die Version.
 Das Board lässt sich jederzeit herausnehmen, neu flashen oder ersetzen.
 
 ℹ️ Firmware mit I2C-Befehlen für den Lagesensor (Fork
-<https://github.com/ChKendel/FluidNC>, Zweig `v4.0.0-i2c`, Release `v4.0.0-i2c-1`, nicht Teil dieses
+<https://github.com/ChKendel/FluidNC>, Zweig `main`, Release `v4.0.0-i2c-1`, nicht Teil dieses
 Projekts): die `firmware.bin` aus diesem Release nehmen (oder dort mit
 PlatformIO bauen, Umgebung `wifi`), neben die Skripte legen und auf demselben
 Weg flashen, mit dieser Datei anstelle von `firmware400.bin`. Der Sensor antwortet erst, wenn

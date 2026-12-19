@@ -8,6 +8,7 @@ and documentation share one version number; the Git tag of a version is
 
 First release, archived on Zenodo: DOI [10.5281/zenodo.24739405](https://doi.org/10.5281/zenodo.24739405)
 (all versions: [10.5281/zenodo.24739404](https://doi.org/10.5281/zenodo.24739404)).
+Certified open source hardware by OSHWA on 2026-12-04, UID [CH000033](https://certification.oshwa.org/ch000033.html).
 Board as manufactured and assembled at JLCPCB on 2025-12-17
 (order Y116, 10 pieces), in use since then in the MakerArm 7M (three boards)
 and in the Scara (one board).

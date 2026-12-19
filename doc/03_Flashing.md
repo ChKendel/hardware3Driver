@@ -6,7 +6,7 @@ At the end FluidNC v4.0.0 runs on the board and `$I` reports the version.
 The board can be taken out, re-flashed or replaced at any time.
 
 ℹ️ Firmware with I2C commands for the accelerometer (fork
-<https://github.com/ChKendel/FluidNC>, branch `v4.0.0-i2c`, release `v4.0.0-i2c-1`, not part of this
+<https://github.com/ChKendel/FluidNC>, branch `main`, release `v4.0.0-i2c-1`, not part of this
 project): take `firmware.bin` from that release (or build it there with
 PlatformIO, environment `wifi`), copy it next to the scripts and flash it the
 same way, with that file in place of `firmware400.bin`. The sensor answers only when the

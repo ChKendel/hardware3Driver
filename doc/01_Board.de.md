@@ -64,7 +64,7 @@ Klammer, von oben: IO0, EN, TX, RX, GND, 3.3 V.*
 | Endschalter-Eingänge | keine eigenen Stecker; gpio.18/19/32 sind die DIAG-Ausgänge der TMC2209 x/y/z (Netze DiagX/DiagY/DiagZ, sensorloses Homing) | KiCad, config |
 | Weitere Anschlüsse (Probe, Not-Halt, Lüfter) | keine; alle Stecker stehen in §1.4 | KiCad |
 | Firmware | FluidNC v4.0.0, Board-Typ «ESP32 Dev Controller V4» | `$I` |
-| Entwurf | eigener Entwurf des Autors; die Pinbelegung folgt dem FluidNC-Beispiel «ESP32 Dev Controller V4». Lizenz CERN-OHL-W-2.0 | Autor |
+| Entwurf | eigener Entwurf des Autors; die Pinbelegung folgt dem FluidNC-Beispiel «ESP32 Dev Controller V4». Lizenz CERN-OHL-W-2.0; OSHWA-Zertifizierung [CH000033](https://certification.oshwa.org/ch000033.html) (2026-12-04) | Autor |
 
 ## 1.3 Belegung des ESP32 (aus den Konfigurationen)
 
@@ -195,7 +195,7 @@ auf dem Board, CS an 3.3 V (I2C aktiv), INT1/INT2 nicht verbunden. Er ist
 registergleich mit dem LIS3DH (WHO_AM_I 0x0F = 0x33).
 
 Unverändertes FluidNC v4.0.0 liest ihn nicht. Der separate Fork
-<https://github.com/ChKendel/FluidNC>, Zweig `v4.0.0-i2c`, Release `v4.0.0-i2c-1` (v4.0.0 plus die
+<https://github.com/ChKendel/FluidNC>, Zweig `main`, Release `v4.0.0-i2c-1` (v4.0.0 plus die
 G-Code-Befehle M260/M261 für I2C), liest ihn über die FluidNC-Konsole, sobald
 die Konfiguration einen Abschnitt `i2c0:` enthält
 (`04_FluidNC_Configuration.de.md` §4.1). An zwei Boards geprüft (2026-11-24,

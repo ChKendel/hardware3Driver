@@ -108,7 +108,7 @@ What the files reveal about the board's pin assignment:
 ## Accelerometer firmware (option)
 
 The LIS2DH12 on the board is not read by unmodified FluidNC. The separate
-fork <https://github.com/ChKendel/FluidNC>, branch `v4.0.0-i2c`, release `v4.0.0-i2c-1`, adds the
+fork <https://github.com/ChKendel/FluidNC>, branch `main`, release `v4.0.0-i2c-1`, adds the
 G-code commands M260/M261 for I2C; built there, its `firmware.bin` is flashed
 with the same scripts in place of `firmware400.bin`. It is not part of this
 project (`../doc/01_Board.md` §1.6).

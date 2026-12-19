@@ -24,7 +24,7 @@ which one applies.
 
 ℹ️ **Accelerometer:** `3axis_hand_v8.yaml` is `3axis_hand_v7.yaml` plus the
 section `i2c0:` (before `start:`, not indented). Usable only with the fork
-firmware `v4.0.0-i2c` (M260/M261, `01_Board.md` §1.6); with unmodified
+firmware `v4.0.0-i2c-1` or later (M260/M261, `01_Board.md` §1.6); with unmodified
 FluidNC the section is harmless but unused.
 ```yaml
 i2c0:

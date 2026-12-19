@@ -19,6 +19,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24739405
     description: "Version 1.0.0"
+  - type: url
+    value: "https://certification.oshwa.org/ch000033.html"
+    description: "OSHWA certification CH000033 (Open Source Hardware Association, 2026-12-04)"
 abstract: >-
   Open-hardware ESP32 board (59 x 29 mm, 4 layers) with three TMC2209
   stepper drivers in UART mode for FluidNC v4.0.0; 12 to 24 V supply, I2C
